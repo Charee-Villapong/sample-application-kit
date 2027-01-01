@@ -5,6 +5,9 @@ AIエージェント（Museなど）が、無料の試供品・サンプルを�
 
 ## おかんのMuseへの渡し方
 
+本人（70代想定）がやることは、Museに「試供品申し込んで」と言うだけ。
+候補探し・規約確認・申込・記録は全部Muse側で進め、本人には平たい言葉で1つずつ聞く形にしてある。
+
 1. このリポジトリのURLを、そのままMuseに渡す。
 2. Museに「このリポジトリの `skill/sample-application/` をカスタムスキルとして入れて」と頼む。
    - Museの場合は `~/workspace/custom-skills/sample-application/` にフォルダごとコピーする。
