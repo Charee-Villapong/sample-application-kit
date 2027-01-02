@@ -33,8 +33,16 @@ description: 無料の試供品・サンプル（全員配布・先着・抽選�
 ## 候補の探し方
 
 - 出所は懸賞・サンプル情報サイトとメーカー公式ページ。
-  例: チャンスイット、懸賞生活、Koubo、とらたぬ情報、アタリバ（購入不要で絞る）、
-  試供品・無料サンプルマガジン、サンプルコスメビュー、とくメモ、無料サンプル生活。
+  - チャンスイット https://www.chance.com/
+  - 懸賞生活 https://www.knshow.com/
+  - Koubo（公募ガイド） https://koubo.jp/category/present/all
+  - とらたぬ情報 https://www.mechatoku.com/ckensho/
+  - アタリバ（購入不要の一覧） https://atari-ba.com/list/open
+  - 試供品・無料サンプルマガジン https://www.sikyohin-magazine.com/
+  - サンプルコスメビュー https://sample.cosmeview.com/sample-new/
+  - とくメモ https://setsuyaku-blog.com/sample/
+  - 無料サンプル生活 https://samplelife.net/sample/
+  - 懸賞当確 https://www.ken-kaku.com/
 - ポータルの掲載だけで申し込まない。**公式ページが今も生きていて受付中か**を必ず確認する。
   古い記事のまま終了しているものが多い。
 - 供給は薄いのが普通。大手メーカーの公式・全員配布は月に数件出ればよい方。
